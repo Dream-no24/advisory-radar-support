@@ -7,6 +7,7 @@ Advisory Radar is an Atlassian Forge app (Jira) built for Atlassian Codegeist 20
 ## What data the app handles
 - Public advisory data: fetched from CISA's public CSAF repository (raw.githubusercontent.com/cisagov/CSAF). No personal data.
 - Your Jira Assets objects (device name, model, order number, firmware version, location) and Jira work items it creates or reads. This data is read and written only inside your own Atlassian site through Atlassian's APIs.
+- Advisory summaries with your impact result (advisory ID, title, affected device count) that the app publishes to your own Atlassian Teamwork Graph through the optional connector. They stay in your Atlassian organization.
 - Small app settings (connection status, last sync time, list of published advisory IDs) in Forge app storage.
 
 ## What the app does not do
